@@ -16,7 +16,7 @@ if [ $# -ge 2 ]; then
 	"$PY" scripts/plates.py $W render
 	cp $W/plate.mp4 public/media/
 	cp $W/fg/*.webp public/media/fg/
-	"$PY" scripts/compose.py
+	"$PY" "scripts/${MUSICA:-compose_misterio}.py" # MUSICA=compose para la primera version
 fi
 mkdir -p out
 bunx remotion render src/index.ts IdaYVuelta out/tmp.mp4 --codec=h264 --crf=17 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac --audio-bitrate=256k ${REMOTION_BROWSER_EXECUTABLE:+--browser-executable=$REMOTION_BROWSER_EXECUTABLE}

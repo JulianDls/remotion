@@ -14,7 +14,7 @@ Video de 90 s (1920×1080, 30 fps) hecho con dos tomas de dron de la misma escol
 
 - **Textos:** `src/IdaYVuelta.tsx` (frase y fotogramas de entrada y salida) y `src/texts.tsx` (animación). Después, `bash scripts/render.sh`.
 - **Imagen:** `scripts/plates.py` (lista `SHOTS`), con el seguimiento de `track.py` y `lamp.py`.
-- **Música y efectos:** `scripts/compose.py`; piano, cuerdas y platos de VS Chamber Orchestra 2 CE (CC0), el resto es síntesis.
+- **Música y efectos:** `scripts/compose_misterio.py` (misteriosa y alarmante, la actual) o `scripts/compose.py` (la primera, luminosa); instrumentos reales de VS Chamber Orchestra 2 CE (CC0), el resto es síntesis.
 - **Todo desde cero:** `bash scripts/render.sh toma1.mp4 toma2.mp4` (requisitos en el propio script).
 
 Las tomas originales, los medios generados y el MP4 no se guardan en git.
